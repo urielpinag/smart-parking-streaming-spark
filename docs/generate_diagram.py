@@ -115,7 +115,7 @@ def main() -> None:
     ax.text(
         0.70,
         0.695,
-        "Docker Network: smart-parking-net  |  Credentials via .env  |  End-to-End Idempotent Pipeline",
+        "Docker Network: spark-cluster_default  |  Credentials via .env  |  End-to-End Idempotent Pipeline",
         ha="center",
         va="center",
         fontsize=9.2,
