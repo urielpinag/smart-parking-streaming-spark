@@ -1,0 +1,25 @@
+# Secrets & local environment
+.env
+
+# Office temporary lock files
+~$*.docx
+
+# Spark checkpoints & runtime artifacts
+checkpoints/
+postgres_data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Node / JS
+node_modules/
+
+# OS
+.DS_Store
+
+# Deliverable binaries (kept locally for Canvas submission)
+project_2.docx
+project_2.pdf
